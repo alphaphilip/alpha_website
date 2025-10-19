@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alpha Graphicx | Creative Design & IT Studio</title>
+  <meta name="description" content="Alpha Graphicx - Modern design and IT solutions. Contact us at 0544809373 or adamteyphilip909@gmail.com for professional logo, flyer, and branding services.">
+  <style>
+    /* RESET */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: #050505;
+      overflow-x: hidden;
+    }
+
+    /* BACKGROUND ANIMATION */
+    .bg {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at 30% 30%, #00b4d8 0%, transparent 60%),
+                  radial-gradient(circle at 70% 70%, #0077ff 0%, transparent 60%);
+      animation: pulse 10s infinite alternate;
+      z-index: -1;
+    }
+
+    @keyframes pulse {
+      from { filter: blur(40px) brightness(0.9); }
+      to { filter: blur(80px) brightness(1.2); }
+    }
+
+    /* HEADER */
+    header {
+      position: sticky;
+      top: 0;
+      background: #53020291;
+      backdrop-filter: blur(65px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 20%;
+      z-index: 10;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    header h1 {
+      color: #00b4d8;
+      font-size: 2.8rem;
+      font-weight: 600;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: slategray;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.5s;
+    }
+
+    nav a:hover {
+      color: #00b4d8;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 10%;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      color: hsl(0, 0%, 0%);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      line-height: 1.6;
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+      color: #ccc;
+    }
+
+    .btn {
+      background: #00b4d8;
+      color: #000;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0077ff;
+      color: white;
+    }
+
+    /* SECTION TITLES */
+    .section-title {
+      text-align: center;
+      color: #00b4d8;
+      font-size: 2rem;
+      margin: 80px 0 40px;
+    }
+
+    /* GALLERY BUTTONS */
+    .gallery-btns {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .gallery-btn {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #fff;
+      padding: 10px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .gallery-btn:hover {
+      background: #00b4d8;
+      color: #000;
+      transform: scale(1.05);
+    }
+
+    /* GALLERY GRID */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px 10%;
+    }
+
+    .gallery img {savedpictures
+      width: 100%;
+      border-radius: 12px;
+      transition: transform 0.3s;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* CONTACT */
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      padding: 50px 10%;
+      background: rgba(255,255,255,0.05);
+      border-radius: 12px;
+      margin-top: 60px;
+      gap: 40px;
+    }
+
+    .contact-info p {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    form {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    button[type="submit"] {
+      background: #00b4d8;
+      color: #000;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button[type="submit"]:hover {
+      background: #0077ff;
+      color: #fff;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: rgba(0,0,0,0.8);
+      font-size: 0.9rem;
+      color: #bbb;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg"></div>
+
+  <header>
+    <h1>Alpha Graphicx</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#work">Our Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Innovative IT & Graphic Design</h2>
+    <p>Welcome to Alpha Graphicx — your creative partner for modern logos, branding, and digital design. We combine technology and art to make your brand stand out.</p>
+    <button class="btn" onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'})">See Our Designs</button>
+  </section>
+
+  <section id="work">
+    <h2 class="section-title">Our Designs</h2>
+    <div class="gallery-btns">
+      <button class="gallery-btn" onclick="loadGallerly('logos')">Logo Designs</button>
+      <button class="gallery-btn" onclick="loadGallerly('flyers')">Flyers</button>
+      <button class="gallery-btn" onclick="loadGallery('cards')">Business Cards</button>
+    </div>
+    <div id="gallery" class="gallery">
+      <p style="text-align:center; color:#aaa;">Click a category above to view samples.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact">
+      <div class="contact-info">
+        <p>📞 <strong>Phone / WhatsApp:</strong> 0544809373</p>
+        <p>📧 <strong>Email:</strong> adamteyphilip909@gmail.com</p>
+        <p>💬 <strong>Request your design online below:</strong></p>
+      </div>
+
+      <form onsubmit="event.preventDefault(); alert('Thanks for contacting Alpha Graphicx! We’ll get back to you shortly.');">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Describe the design you want..." required></textarea>
+        <button type="submit">Send Request</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Alpha Graphicx | Powered by Creative I.T. Professionals
+  </footer>
+
+  <script>
+    const galleryData = {
+      logos: [
+        "savadpictures",
+        "https://dummyimage.com/400x300/00b4d8/ffffff&text=Creative+Logo",
+        "https://dummyimage.com/400x300/00cc99/ffffff&text=Tech+Logo"
+      ],
+      flyers: [
+        "https://dummyimage.com/400x300/ff3366/ffffff&text=Event+Flyer",
+        "https://dummyimage.com/400x300/9933ff/ffffff&text=Promo+Flyer"
+      ],
+      cards: [
+        "https://dummyimage.com/400x300/333333/ffffff&text=Business+Card+1",
+        "https://dummyimage.com/400x300/444444/ffffff&text=Business+Card+2"
+      ]
+    };
+
+    function loadGallery(type) {
+      const gallery = document.getElementById('gallery');
+      gallery.innerHTML = galleryData[type]
+        .map(img => `<img src="${img}" alt="${type} design">`)
+        .join('');
+    }
+  </script>
+
+</body>
+</html>
+<img> src="logo.png" alt="">
